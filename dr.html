@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>د. بجاد بن خلف البديري | مستشار واستاذ جامعي</title>
+    <link rel="icon" href="/images/icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --primary-dark: #0d47a1;
+            --secondary: #f8f9fa;
+            --text: #333;
+            --text-light: #666;
+            --white: #fff;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Tajawal', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--secondary);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-right: 10px;
+        }
+
+        .logo-icon {
+            color: var(--primary);
+            font-size: 1.8rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-right: 30px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(26, 115, 232, 0.8), rgba(13, 71, 161, 0.9));
+            color: var(--white);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--white);
+            color: var(--primary);
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid transparent;
+            margin: 5px;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--white);
+            border-color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--white);
+            color: var(--primary);
+        }
+
+        /* Biography Section */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary);
+        }
+
+        .bio-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .bio-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .bio-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .bio-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .bio-text {
+            flex: 1;
+        }
+
+        .bio-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary-dark);
+        }
+
+        .bio-text p {
+            margin-bottom: 15px;
+            color: var(--text-light);
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        /* Achievements Section */
+        .achievements {
+            background-color: var(--white);
+        }
+
+        .achievements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .achievement-card {
+            background-color: var(--secondary);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .achievement-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .achievement-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: var(--primary-dark);
+        }
+
+        /* Education Section */
+        .education-timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .education-timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 50%;
+            width: 2px;
+            background-color: var(--primary);
+            transform: translateX(50%);
+        }
+
+        .timeline-item {
+            margin-bottom: 40px;
+            position: relative;
+            width: 50%;
+            padding-left: 40px;
+        }
+
+        .timeline-item:nth-child(even) {
+            margin-right: 50%;
+            padding-left: 0;
+            padding-right: 40px;
+        }
+
+        .timeline-content {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            left: -10px;
+            width: 0;
+            height: 0;
+            border-top: 10px solid transparent;
+            border-bottom: 10px solid transparent;
+            border-right: 10px solid var(--white);
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::before {
+            left: auto;
+            right: -10px;
+            border-right: none;
+            border-left: 10px solid var(--white);
+        }
+
+        .timeline-year {
+            position: absolute;
+            top: 20px;
+            left: -80px;
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .timeline-item:nth-child(even) .timeline-year {
+            left: auto;
+            right: -80px;
+        }
+
+        /* Certifications Section */
+        .certifications {
+            background-color: var(--secondary);
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .cert-item {
+            background-color: var(--white);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .cert-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .cert-item h4 {
+            color: var(--primary-dark);
+            margin-bottom: 10px;
+        }
+
+        .cert-item p {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--white);
+        }
+
+        .footer-column p, .footer-column a {
+            color: #ccc;
+            margin-bottom: 10px;
+            display: block;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-column a:hover {
+            color: var(--white);
+            padding-right: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .bio-content {
+                flex-direction: column;
+            }
+            
+            .bio-image, .bio-text {
+                flex: none;
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: block;
+            }
+
+            nav ul {
+                position: fixed;
+                top: 80px;
+                right: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: var(--white);
+                flex-direction: column;
+                align-items: center;
+                padding-top: 50px;
+                transition: var(--transition);
+            }
+
+            nav ul.active {
+                right: 0;
+            }
+
+            nav ul li {
+                margin: 15px 0;
+            }
+
+            .education-timeline::before {
+                right: 30px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 0;
+                padding-right: 70px;
+            }
+
+            .timeline-item:nth-child(even) {
+                margin-right: 0;
+                padding-right: 70px;
+            }
+
+            .timeline-year {
+                right: 0;
+                left: auto;
+            }
+
+            .timeline-item:nth-child(even) .timeline-year {
+                right: 0;
+            }
+
+            .timeline-content::before {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-user-tie logo-icon"></i>
+                <h1>د. بجاد البديري</h1>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#biography">السيرة الذاتية</a></li>
+                    <li><a href="#achievements">الإنجازات</a></li>
+                    <li><a href="#education">المسيرة الأكاديمية</a></li>
+                    <li><a href="#certifications">الشهادات</a></li>
+                    <li><a href="#contact">اتصل بي</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h2>د. بجاد بن خلف البديري</h2>
+            <p>مستشار الشركات المحلية والدولية والاتصال المؤسسي | أستاذ مشارك في العلوم الصيدلانية</p>
+            <div class="hero-buttons">
+                <a href="#biography" class="btn">تعرف على المزيد</a>
+                <a href="#contact" class="btn btn-outline">اتصل بي</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biography Section -->
+    <section class="section" id="biography">
+        <div class="container">
+            <div class="section-title">
+                <h2>السيرة الذاتية</h2>
+            </div>
+            <div class="bio-content">
+                <div class="bio-image">
+                    <img src="/images/د.بجاد بن خلف البديرى.png" alt="د. بجاد البديري">
+                </div>
+                <div class="bio-text">
+                    <h3>نبذة عن د. بجاد البديري</h3>
+                    <p>د. بجاد بن خلف البديري هو مستشار معتمد وخبير في مجال الشركات المحلية والدولية والاتصال المؤسسي، بالإضافة إلى كونه أستاذاً مشاركاً في العلوم الصيدلانية. يحمل الدكتوراه في العلوم الصيدلانية (صيدلة صناعية) من جامعة مسيسيبي بالولايات المتحدة الأمريكية.</p>
+                    <p>يشغل حالياً منصب مستشار الشركات المحلية والدولية والاتصال المؤسسي في الأمانة العامة لمجلس شؤون الجامعات، وسبق له العمل كمستشار لوكالة الابتعاث ووكالة التعليم الجامعي في وزارة التعليم.</p>
+                    <p>يتمتع د. البديري بخبرة واسعة في مجال العلاقات الدولية والتعاون الأكاديمي، حيث مثل المملكة العربية السعودية في العديد من المحافل الدولية بما في ذلك اليونسكو والاتحاد الأوروبي، كما شارك في العديد من اللجان المشتركة بين المملكة ودول أخرى.</p>
+                    <p>إلى جانب عمله الإداري والاستشاري، يواصل د. البديري مسيرته الأكاديمية كأستاذ مشارك في قسم الصيدلاتيات بكلية الصيدلة في جامعة الأمير سطام بن عبد العزيز، حيث يشارك في تدريس وإشراف طلاب الدراسات العليا وإجراء الأبحاث العلمية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="section achievements" id="achievements">
+        <div class="container">
+            <div class="section-title">
+                <h2>أبرز الإنجازات</h2>
+            </div>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>التكريم الوزاري</h3>
+                    <p>حصل على تكريم من سعادة وكيل وزارة التعليم للتعليم الجامعي في حفل تكريم الموظفين المتميزين في أبريل 2024.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>إشادة مجلس الوزراء</h3>
+                    <p>إشادة مجلس الوزراء بنتائج أعمال اللجنة السعودية المغربية المشتركة والتي تم فيها تمثيل وزارة التعليم في يونيو 2022.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-microphone"></i>
+                    </div>
+                    <h3>تمثيل المملكة في اليونسكو</h3>
+                    <p>تشريف بإعداد وإلقاء كلمات المملكة في مجال التعليم أمام سفراء ومندوبي الدول الأعضاء بالمجلس التنفيذي لليونسكو في باريس عام 2022.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>تطوير نموذج الأعمال</h3>
+                    <p>تأسيس وتطوير نموذج أعمال لتدفق العمل في الإدارة العامة للمنظمات الدولية بوزارة التعليم وتدريب الموظفين للعمل من خلاله.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>زمالة الدراسات العليا</h3>
+                    <p>حصل على زمالة كلية الدراسات العليا من جامعة مسيسيبي، أكسفورد، الولايات المتحدة الأمريكية عام 2018.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>جائزة التميز البحثي</h3>
+                    <p>حصل على جائزة الإنجاز والتميز لطلبة الدراسات العليا من جامعة مسيسيبي، الولايات المتحدة الأمريكية عام 2017.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+        <div class="container">
+            <div class="section-title">
+                <h2>المسيرة الأكاديمية والمهنية</h2>
+            </div>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2024 - الآن</div>
+                    <div class="timeline-content">
+                        <h3>مستشار الشركات المحلية والدولية</h3>
+                        <p>الأمانة العامة لمجلس شؤون الجامعات</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2023 - 2024</div>
+                    <div class="timeline-content">
+                        <h3>مستشار وكالة الابتعاث</h3>
+                        <p>وزارة التعليم</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2022 - 2023</div>
+                    <div class="timeline-content">
+                        <h3>مدير عام الإدارة العامة للمنظمات الدولية</h3>
+                        <p>وزارة التعليم</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2022 - الآن</div>
+                    <div class="timeline-content">
+                        <h3>أستاذ مشارك</h3>
+                        <p>جامعة الأمير سطام بن عبد العزيز</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2018</div>
+                    <div class="timeline-content">
+                        <h3>دكتوراه في العلوم الصيدلانية</h3>
+                        <p>جامعة مسيسيبي، الولايات المتحدة الأمريكية</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2009</div>
+                    <div class="timeline-content">
+                        <h3>بكالوريوس العلوم الصيدلانية</h3>
+                        <p>جامعة الملك سعود، الرياض</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications" id="certifications">
+        <div class="container">
+            <div class="section-title">
+                <h2>الشهادات المهنية</h2>
+            </div>
+            <div class="cert-grid">
+                <div class="cert-item">
+                    <h4>محترف محتوى الأعمال في القيادة</h4>
+                    <p>الجمعية الدولية لتدريب الأعمال (IBTA)</p>
+                    <p>2024</p>
+                </div>
+                <div class="cert-item">
+                    <h4>محترف محتوى الأعمال في ديناميكية دعم اتخاذ القرار</h4>
+                    <p>الجمعية الدولية لتدريب الأعمال (IBTA)</p>
+                    <p>2024</p>
+                </div>
+                <div class="cert-item">
+                    <h4>محترف الإستراتيجية وتخطيط الأعمال المعتمد</h4>
+                    <p>معهد مؤشرات الأداء الرئيسية - أستراليا</p>
+                    <p>2023</p>
+                </div>
+                <div class="cert-item">
+                    <h4>محترف قياس مؤشرات الأداء الرئيسية المعتمد</h4>
+                    <p>معهد مؤشرات الأداء الرئيسية - أستراليا</p>
+                    <p>2022</p>
+                </div>
+                <div class="cert-item">
+                    <h4>برنامج Forward</h4>
+                    <p>شركة ماكنزي للاستشارات</p>
+                    <p>2023</p>
+                </div>
+                <div class="cert-item">
+                    <h4>الحوكمة في القطاع العام</h4>
+                    <p>أكاديمية الحوكمة - المؤسسة العامة للتدريب التقني والمهني</p>
+                    <p>2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>معلومات الاتصال</h3>
+                    <p><i class="fas fa-phone"></i> +966550522440</p>
+                    <p><i class="fas fa-envelope"></i> Bjad2003@hotmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                </div>
+                <div class="footer-column">
+                    <h3>روابط سريعة</h3>
+                    <a href="#home">الرئيسية</a>
+                    <a href="#biography">السيرة الذاتية</a>
+                    <a href="#achievements">الإنجازات</a>
+                    <a href="#education">المسيرة الأكاديمية</a>
+                    <a href="#certifications">الشهادات</a>
+                </div>
+                <div class="footer-column">
+                    <h3>تواصل معي</h3>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/bjad-albudairy" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://x.com/bjadkh" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="mailto:Bjad2003@hotmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2025 د. بجاد بن خلف البديري. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav ul').classList.toggle('active');
+        });
+
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu after clicking a link
+                    document.querySelector('nav ul').classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
